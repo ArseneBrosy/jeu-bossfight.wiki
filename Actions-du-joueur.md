@@ -2,7 +2,7 @@
 - Sauter
 - Double jump ?
 - Attaquer (chaque joueur peut choisir une attaque)
-  - pousser les autres
-  - bouclier
-  - triple jump
+  - Pousser les autres
+  - Bouclier
+  - Triple jump
   - ...
