@@ -4,4 +4,5 @@
 - Attaquer (chaque joueur peut choisir une attaque)
   - pousser les autres
   - bouclier
+  - triple jump
   - ...
