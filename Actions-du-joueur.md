@@ -1,0 +1,7 @@
+- Se déplacer (droite gauche)
+- Sauter
+- Double jump ?
+- Attaquer (chaque joueur peut choisir une attaque)
+  - pousser les autres
+  - bouclier
+  - ...
