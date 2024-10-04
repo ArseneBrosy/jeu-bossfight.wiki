@@ -1,8 +1,5 @@
 # Déroulement classique
-x joueurs (2-5)\
-x-1 boss a combattre\
-A chaque fois qu'un joueur meurt le boss à gagné et on passe au suivant.\
-L'ordre des boss est aléatoire parmi une liste de boss existant\
+Chaque boss nous attaque pendant 1-2 min.\
 Le dernier joueur en vie gagne la partie.
 
 # Idée de partie avec plus de joueurs
